@@ -137,6 +137,7 @@ SUBDIRS = \
 	Corvus \
 	DTOpenLayer \
 	DemoCamera \
+	DemoCameraMod \
 	Diskovery \
 	EnderscopeStage \
 	EvidentIX85 \

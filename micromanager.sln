@@ -8,6 +8,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MMCoreJ_wrap", "MMCoreJ_wra
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DemoCamera", "DeviceAdapters\DemoCamera\DemoCamera.vcxproj", "{806A629B-7EAA-4265-A4C0-8A0EC03B104F}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DemoCameraMod", "DeviceAdapters\DemoCameraMod\DemoCameraMod.vcxproj", "{83695BB4-B10E-4D99-8FBF-F7592A0ACBD0}"
+EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ParallelPort", "DeviceAdapters\ParallelPort\ParallelPort.vcxproj", "{1FCA5DD9-57F4-45A4-9141-8AE392E2AFE8}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PVCAM", "DeviceAdapters\PVCAM\PVCAM.vcxproj", "{A28DEB4E-E645-4990-A91D-4A7FF6762239}"
@@ -565,9 +567,13 @@ Global
 		{EFA68887-8A97-49D7-BAB4-768E15A4E597}.Release|x64.ActiveCfg = Release|x64
 		{EFA68887-8A97-49D7-BAB4-768E15A4E597}.Release|x64.Build.0 = Release|x64
 		{806A629B-7EAA-4265-A4C0-8A0EC03B104F}.Debug|x64.ActiveCfg = Debug|x64
+		{83695BB4-B10E-4D99-8FBF-F7592A0ACBD0}.Debug|x64.ActiveCfg = Debug|x64
 		{806A629B-7EAA-4265-A4C0-8A0EC03B104F}.Debug|x64.Build.0 = Debug|x64
+		{83695BB4-B10E-4D99-8FBF-F7592A0ACBD0}.Debug|x64.Build.0 = Debug|x64
 		{806A629B-7EAA-4265-A4C0-8A0EC03B104F}.Release|x64.ActiveCfg = Release|x64
+		{83695BB4-B10E-4D99-8FBF-F7592A0ACBD0}.Release|x64.ActiveCfg = Release|x64
 		{806A629B-7EAA-4265-A4C0-8A0EC03B104F}.Release|x64.Build.0 = Release|x64
+		{83695BB4-B10E-4D99-8FBF-F7592A0ACBD0}.Release|x64.Build.0 = Release|x64
 		{1FCA5DD9-57F4-45A4-9141-8AE392E2AFE8}.Debug|x64.ActiveCfg = Debug|x64
 		{1FCA5DD9-57F4-45A4-9141-8AE392E2AFE8}.Debug|x64.Build.0 = Debug|x64
 		{1FCA5DD9-57F4-45A4-9141-8AE392E2AFE8}.Release|x64.ActiveCfg = Release|x64
